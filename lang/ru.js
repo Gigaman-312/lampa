@@ -1147,6 +1147,9 @@ export default {
     notice_socket_reply: 'Ответил(а) на ваш комментарий к «{title}»',
     notice_friend_recommend: 'Совет друга',
     notice_friend_recommend_text: 'Советует посмотреть',
+    notice_person_movie: 'Новый фильм',
+    notice_person_movie_text: 'Вы подписаны на уведомления о новых фильмах',
+    subscribe_person_success: 'Вы подписались. Сообщим, когда выйдет новый фильм',
     watch_history_all: 'Все',
     watch_history_of_total: '{watched} из {total} {episodes}',
     watch_history_episodes: 'серия|серии|серий',
@@ -1430,6 +1433,8 @@ export default {
     pincode_use_toggle: 'Нажмите и удерживайте кнопку OK, чтобы сменить раскладку.',
 
     storage_quota_exceeded: 'Превышен лимит хранилища. Удалите кеш и повторите попытку.',
+    storage_key: 'Ключ',
+    storage_value: 'Значение',
 
     ai_search_start_typing: 'Спросите у AI-ассистента, какие фильмы вы хотите найти. Например: "Фильмы про космос"',
     ai_search_limit: 'Лимит запросов превышен. Попробуйте повторить запрос позже. С подпиской CUB Premium лимиты будут увеличены, и вам не придется ждать!',
@@ -1469,6 +1474,10 @@ export default {
     developer_param_nodemo: 'Отключить демонстрационный режим',
     developer_param_ads: 'Показывать рекламу',
     developer_param_fps: 'Показывать FPS',
+    developer_param_mirror: 'Переключение зеркала',
+    developer_param_mirror_auto: 'Автоматически',
+    developer_param_mirror_fixed: 'Только выбранное',
+    developer_param_mirror_descr: 'Автоматически — если основной домен недоступен, используется другое зеркало, а после восстановления происходит возврат. Только выбранное — запросы идут лишь на основной домен.',
 
     developer_trigger_help_1: 'Почти догадались :)',
     developer_trigger_help_2: 'Еще немного :)',

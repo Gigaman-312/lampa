@@ -1143,6 +1143,9 @@ export default {
     notice_socket_reply: 'Respondió a tu comentario sobre «{title}»',
     notice_friend_recommend: 'Recomendación de un amigo',
     notice_friend_recommend_text: 'Recomienda verla',
+    notice_person_movie: 'Nueva película',
+    notice_person_movie_text: 'Estás suscrito a los avisos de nuevas películas',
+    subscribe_person_success: 'Suscripción activada. Te avisaremos cuando se estrene una nueva película',
     watch_history_all: 'Todo',
     watch_history_of_total: '{watched} de {total} {episodes}',
     watch_history_episodes: 'episodio|episodios',
@@ -1425,6 +1428,8 @@ export default {
     pincode_use_toggle: 'Mantén pulsado el botón OK para cambiar la distribución.',
 
     storage_quota_exceeded: 'Se superó la cuota de almacenamiento. Borra la caché e inténtalo de nuevo.',
+    storage_key: 'Clave',
+    storage_value: 'Valor',
 
     ai_search_start_typing: 'Pregunta al asistente de IA qué películas quieres encontrar. Por ejemplo: "Películas sobre el espacio"',
     ai_search_limit: 'Se superó el límite de solicitudes. Inténtalo más tarde. Con una suscripción a CUB Premium los límites aumentan y no tendrás que esperar.',
@@ -1464,6 +1469,10 @@ export default {
     developer_param_nodemo: 'Desactivar modo demo',
     developer_param_ads: 'Mostrar anuncios',
     developer_param_fps: 'Mostrar FPS',
+    developer_param_mirror: 'Cambio de espejo',
+    developer_param_mirror_auto: 'Automático',
+    developer_param_mirror_fixed: 'Solo el seleccionado',
+    developer_param_mirror_descr: 'Automático: si el dominio principal no está disponible, se usa otro espejo hasta que se recupere. Solo el seleccionado: las solicitudes van únicamente al dominio principal.',
 
     developer_trigger_help_1: 'Casi lo tienes :)',
     developer_trigger_help_2: 'Solo un poco más :)',

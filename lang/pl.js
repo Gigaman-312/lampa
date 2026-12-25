@@ -1122,6 +1122,9 @@ export default {
     notice_socket_reply: 'Odpowiedział(a) na twój komentarz do „{title}”',
     notice_friend_recommend: 'Polecenie od znajomego',
     notice_friend_recommend_text: 'Poleca obejrzeć',
+    notice_person_movie: 'Nowy film',
+    notice_person_movie_text: 'Subskrybujesz powiadomienia o nowych filmach',
+    subscribe_person_success: 'Subskrypcja włączona. Damy znać, gdy pojawi się nowy film',
     watch_history_all: 'Wszystko',
     watch_history_of_total: '{watched} z {total} {episodes}',
     watch_history_episodes: 'odcinek|odcinki|odcinków',
@@ -1405,6 +1408,8 @@ export default {
     pincode_use_toggle:  'Przytrzymaj OK, aby zmienić układ.',
 
     storage_quota_exceeded:  'Przekroczono limit pamięci. Wyczyść cache.',
+    storage_key: 'Klucz',
+    storage_value: 'Wartość',
 
     ai_search_start_typing:  'Zapytaj AI o filmy, np. „filmy o kosmosie”',
     ai_search_limit:  'Przekroczono limit zapytań AI.',
@@ -1444,6 +1449,10 @@ export default {
     developer_param_nodemo:  'Wyłącz tryb demo',
     developer_param_ads:  'Pokaż reklamy',
     developer_param_fps:  'Pokaż FPS',
+    developer_param_mirror: 'Przełączanie serwera lustrzanego',
+    developer_param_mirror_auto: 'Automatycznie',
+    developer_param_mirror_fixed: 'Tylko wybrany',
+    developer_param_mirror_descr: 'Automatycznie: jeśli domena główna jest niedostępna, używany jest inny serwer lustrzany, aż do jej przywrócenia. Tylko wybrany: żądania trafiają wyłącznie do domeny głównej.',
 
     developer_trigger_help_1:  'Prawie',
     developer_trigger_help_2:  'Jeszcze trochę',
